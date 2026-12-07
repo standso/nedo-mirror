@@ -142,3 +142,13 @@ The inference examples use assets from [Gaia](https://github.com/AnkaChan/Gaia),
 ## License
 
 This repository is licensed under the [Apache License 2.0](LICENSE).
+
+
+## Star history
+
+<a href="https://gitstars.io/repo/github/zhojyu/nedo">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitstars.io/api/embed/gitstars.svg?provider=github&repo=zhojyu%2Fnedo&theme=dark&range=90d&metric=stars">
+    <img alt="GitHub star history for zhojyu/nedo" src="https://gitstars.io/api/embed/gitstars.svg?provider=github&repo=zhojyu%2Fnedo&theme=light&range=90d&metric=stars">
+  </picture>
+</a>
